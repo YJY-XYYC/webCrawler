@@ -1,0 +1,91 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Python相关文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 编译产物
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+tmp/
+temp/
+
+# 日志文件
+*.log
+logs/
+
+# 配置文件（如果包含敏感信息）
+# wordcloud_config.json
+
+# 安装程序
+GitInstaller.exe
+
+# 形状素材（如果不需要版本控制）
+# 形状素材/
+
+# 测试文件
+.test/
+
+# 打包文件
+*.egg-info/
+dist/
+build/
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE相关
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 备份文件
+*.bak
+*.backup
+
+# 数据库文件
+*.db
+*.sqlite3
+
+# 大型媒体文件
+*.mp4
+*.avi
+*.mov
+# *.jpg
+# *.png
+# *.gif
+
+# 可执行文件
+*.exe
+*.dll
+*.so
+*.dylib

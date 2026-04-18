@@ -1,0 +1,17 @@
+{
+  "width": 800,
+  "height": 600,
+  "max_words": 200,
+  "min_font": 10,
+  "max_font": 104,
+  "margin": 2,
+  "prefer_horizontal": 0.9,
+  "bg_color": "#ffffff",
+  "transparent": false,
+  "color_scheme": "随机配色",
+  "custom_colors": "#FF6B6B,#4ECDC4,#45B7D1,#96CEB4,#FFEAA7",
+  "font": "Microsoft YaHei",
+  "stopwords": "的,了,是,在,我,有,和,就,不,人,都,一,一个,上,也,很,到,说,要,去,你,会,着,没有,看,好,自己,这",
+  "export_scale": "1x",
+  "shape": "自定义"
+}
